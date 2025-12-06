@@ -1,4 +1,4 @@
-# Skills & Experience
+# Arkadiusz Kalejta - Skills & Experience
 
 ---
 
